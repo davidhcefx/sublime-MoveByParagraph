@@ -1,6 +1,6 @@
 # sublime-MoveByParagraph
 
-A Sublime Text 2 plugin extension to the move command
+A Sublime Text plugin extension to the move command
 
 A new command is added, `"move_by_paragraph"`.  These `"args"` are accepted:
 
